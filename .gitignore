@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/classification/*.h5
+models/classification/*.keras
+models/detection/*.pt
+results/
+*.egg-info/
+dist/
+build/
+.env
+*.log
+runs/
